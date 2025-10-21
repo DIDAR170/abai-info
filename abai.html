@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Абай Құнанбайұлы — Ақын және ойшыл</title>
+  <meta name="description" content="Абай Құнанбайұлы туралы ақпарат және оның ең танымал шығармалары." />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kazakh:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #e6e6e6;
+      --card: #ffffff;
+      --accent: #2b6cb0;
+      --muted: #555;
+      font-family: "Noto Sans Kazakh", sans-serif;
+    }
+
+    body{
+      margin:0;
+      background: var(--bg);
+      color:#111;
+      line-height:1.6;
+      font-size: 18px;
+    }
+
+    header{
+      background:#f5f5f5;
+      padding:16px 24px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    header h1{
+      margin:0;
+      font-size:24px;
+      font-weight:700;
+    }
+
+    nav{
+      margin-top:8px;
+    }
+
+    nav a{
+      text-decoration:none;
+      color: var(--accent);
+      margin-right:16px;
+      font-weight:600;
+      transition:0.2s;
+      font-size:18px;
+    }
+
+    nav a:hover, nav a.active{
+      text-decoration:underline;
+    }
+
+    .container{
+      max-width:900px;
+      margin: 30px auto;
+      padding:20px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .card{
+      background: var(--card);
+      border-radius:10px;
+      box-shadow:0 4px 16px rgba(0,0,0,0.05);
+      padding:24px;
+    }
+
+    h2{
+      margin-top:0;
+      color:#222;
+    }
+
+    .quote{
+      border-left:4px solid var(--accent);
+      padding-left:12px;
+      font-style:italic;
+      color:#333;
+      margin:10px 0;
+    }
+
+    ul{
+      padding-left:20px;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      font-size:14px;
+      color:var(--muted);
+    }
+
+    /* Tabs */
+    .tab-content{display:none;}
+    .tab-content.active{display:block;}
+
+    /* Мобильная адаптация */
+    @media (max-width: 600px) {
+      .container {
+        width: 90%;
+        margin: 20px auto;
+        padding: 16px;
+      }
+
+      header h1 {
+        font-size: 20px;
+      }
+
+      nav {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        margin-top: 12px;
+      }
+
+      nav a {
+        margin-right: 0;
+        font-size: 16px;
+      }
+
+      .card {
+        padding: 16px;
+      }
+
+      h2 {
+        font-size: 20px;
+      }
+
+      body {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Абай Құнанбайұлы</h1>
+    <nav>
+      <a href="#" class="tab-link active" data-tab="home">Басты бет</a>
+      <a href="#" class="tab-link" data-tab="works">Шығармалары</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <!-- Басты бет -->
+    <section id="home" class="tab-content active card">
+      <h2>Қысқаша өмірбаяны</h2>
+      <p>
+        Абай Құнанбайұлы (1845–1904) — қазақ халқының ұлы ақыны, философы, композиторы, ағартушысы және қоғам қайраткері. 
+        Ол Семей өңіріндегі Шыңғыс тауында дүниеге келген. Абайдың әкесі Құнанбай Өскенбайұлы — өз заманында елге беделді, 
+        әділ би әрі басқарушы болған адам. Анасы Ұлжан мен әжесі Зере — мейірімділігімен, ақылдылығымен Абайдың 
+        тұлғалық қалыптасуына ерекше ықпал еткен жандар.
+      </p>
+      <p>
+        Абай жас кезінен зерек, алғыр бала болып өсті. Ол ауыл молдасынан хат танып, кейін Семей қаласындағы медреседе білім алды.
+        Сол жерде ол шығыс классиктерінің еңбектерімен және ислам философиясымен танысты. Сонымен қатар, 
+        Семей кітапханасы арқылы орыс және батыс әдебиетімен сусындап, Пушкин, Лермонтов, Крылов сияқты 
+        ақын-жазушылардың шығармаларын оқып, қазақ тіліне аударды.
+      </p>
+      <p>
+        Абайдың шығармалары — адамзаттық құндылықтарға, білімге, еңбекқорлыққа және әділеттілікке үндейтін терең ойлы туындылар. 
+        Оның поэзиясы мен «Қара сөздері» қазақ әдебиетінің жаңа дәуірін ашты. Абай адам болудың мәнін, рухани тазалық пен 
+        білімнің маңызын ерекше дәріптеді.
+      </p>
+      <div class="quote">
+        «Ғылым таппай мақтанба, орын таппай баптанба.»
+      </div>
+      <p>
+        Ақынның музыкалық мұрасы да аса бай. Оның «Көзімнің қарасы», «Желсіз түнде жарық ай», «Айттым сәлем, Қаламқас» сияқты 
+        әндері бүгінгі күнге дейін халық жүрегінен орын алған. 
+        Абай өз шығармалары арқылы қазақ халқын оятуға, мәдениет пен өнердің қадірін ұғынуға шақырды.
+      </p>
+      <p>
+        Ол өмірінің соңғы жылдарын туған жері Шыңғыстауда өткізіп, халықтың рухани дамуына арналған шығармашылықпен айналысты. 
+        Абайдың ойлары мен еңбектері қазақ мәдениетінің дамуында өлшеусіз рөл атқарды. 
+        Бүгінде оның есімі бүкіл әлемге танымал, ал мұрасы — ұлттың мәңгілік рухани байлығы.
+      </p>
+    </section>
+
+    <!-- Шығармалары -->
+    <section id="works" class="tab-content card">
+      <h2>Абайдың ең танымал шығармалары</h2>
+      <p>Абайдың шығармалары поэзия, философия және музыка салаларын қамтиды.</p>
+
+      <ul>
+        <li><strong>«Қара сөздер»</strong> — 45 ғақлия сөзден тұратын философиялық еңбектер жинағы.</li>
+        <li><strong>«Сегіз аяқ»</strong> — күрделі өлеңдік формадағы поэзия туындысы.</li>
+        <li><strong>«Көзімнің қарасы»</strong> — махаббат тақырыбындағы танымал өлең және ән.</li>
+        <li><strong>«Желсіз түнде жарық ай»</strong> — табиғат пен сезім әуезін суреттейтін ән.</li>
+        <li><strong>«Интернатта оқып жүр»</strong> — жастарды ғылым мен адал еңбекке шақыратын өлең.</li>
+      </ul>
+
+      <p>
+        Сонымен қатар Абай орыс әдебиетінің классиктерін қазақ тіліне аударып, 
+        Пушкин, Лермонтов, Крылов шығармаларын халыққа танытқан.
+      </p>
+    </section>
+  </div>
+
+  <footer>
+    © 2025 Абай туралы ақпараттық сайт (мысал бет)
+  </footer>
+
+  <script>
+    const links = document.querySelectorAll('.tab-link');
+    const tabs = document.querySelectorAll('.tab-content');
+
+    links.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = link.dataset.tab;
+
+        links.forEach(l => l.classList.remove('active'));
+        link.classList.add('active');
+
+        tabs.forEach(tab => {
+          tab.classList.toggle('active', tab.id === target);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
